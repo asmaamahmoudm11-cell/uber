@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RideNow - Book your ride easily anywhere in Egypt.">
+    <title>RideNow | Book Your Ride</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <nav class="navbar">
+
+            <div class="navlogo">
+                <h1><a href="index.html">Uber</a></h1>
+            </div>
+            <div class="navlinks">
+                <ul>
+                    <li><button class="navhover" aria-label="Toggle Dark Mode"><i class="fa-solid fa-moon"></i></button>
+                    </li>
+                    <li><button class="navhover" aria-label="Change Language"><i
+                                class="fa-solid fa-language"></i></button></li>
+                    <li><a href="Booking.html">Ride</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="navbut">
+                <button class="signin" type="button "><a href="signin.html">Sign in</a></button>
+                <button class="signin" type="button "><a href="signup.html">Sign up</a></button>
+            </div>
+            <button class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+     <div class="first">
+        <h2>About Uber App</h2>
+     <p>The premier ride-booking Platform in Egypt, providing you with an easy, safe,<br>and comforatble transportation experience across the country</p>
+     </div>
+     <div class="second">
+        <div class="est">
+            <h3>Established in 2026</h3>
+        </div>
+     </div>
+     <div class="third">
+        <div class="vision">
+            <h3>Our Vision</h3>
+            <p>To be the leading smart transportation platform in Egypt<br> and the middle East, providing innovative mobiltiy<br> solutions that connects people to their destinations with<br> ease and safety</p>
+        </div>
+        <div class="mission">
+            <h3>Our Mission</h3>
+            <p>Providing reliable and affordable transportation services<br> to all Egyptians, while maintaining the highest standards<br> of quality, safety, and customer service</p>
+        </div>
+     </div>
+     <div class="color">
+        <h3>App features</h3>
+        <div class="fourth">
+                <div class="features">
+                   <i class="fa-regular fa-clock" style="color: rgb(0, 0, 0);"></i>
+            <h4>Fast Booking</h4>
+            <p>Book your ride in seconds through our easy-to-use app</p>
+        </div>
+        <div class="features">
+           <i class="fa-brands fa-apple-pay" style="color: rgb(0, 0, 0);"></i>
+            <h4>Secure Payments</h4>
+            <p>All payments are protected with the latest encryption and security technologies</p>
+        </div>
+        <div class="features">
+           <i class="fa-solid fa-car-on" style="color: rgb(0, 0, 0);"></i>
+            <h4>Real-time Tracking</h4>
+            <p>Track your driver's location and know arrival time accurately</p>
+        </div>
+        <div class="features">
+            <i class="fa-regular fa-id-card" style="color: rgb(0, 0, 0);"></i>
+            <h4>Professional Drivers</h4>
+            <p>All drivers are trained and licensed to ensure a safe and comfortable ride</p>
+        </div>
+        </div>
+    
+     </div>
+     <div class="fifth">
+        <h3>Download the App Now</h3>
+        <P>Available on iOS and Android devices</P>
+        <button>Download on App Store</button>
+        <button>Download on Google Play</button>
+     </div>
+
+      <footer>
+        <div class="footer-contain">
+            <div class="footer">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a href="About.html">About the App</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer">
+                <h2>Our Services</h2>
+                <ul>
+                    <li><a href="Booking.html">Ride Booking</a></li>
+                    <li><a href="Booking.html">Airport Transfers</a></li>
+                    <li><a href="#">City Rides</a></li>
+                    <li><a href="Booking.html">Premium Cars</a></li>
+                </ul>
+            </div>
+            <div class="footer">
+                <h2>Contact Information</h2>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-envelope"></i> info@ridenow.com</li>
+                    <li><i class="fa-solid fa-phone"></i> +201215484525</li>
+                    <li><i class="fa-solid fa-location-crosshairs"></i> Cairo, Egypt</li>
+                </ul>
+            </div>
+            <div class="footer">
+                <h2>Follow Us</h2>
+                <ul class="social-icons">
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-bottom">
+            © 2026 RideNow. All rights reserved.
+        </div>
+    </footer>
+    <script>
+        const toggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".navlinks");
+        const navBut = document.querySelector(".navbut");
+        toggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+            navBut.classList.toggle("active");
+        });
+    </script>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="navlogo">
+                <h1><a href="index.html">Uber</a></h1>
+            </div>
+            <div class="navlinks">
+                <ul>
+                    <li><button class="navhover" aria-label="Toggle Dark Mode"><i class="fa-solid fa-moon"></i></button>
+                    </li>
+                    <li><button class="navhover" aria-label="Change Language"><i
+                                class="fa-solid fa-language"></i></button></li>
+                    <li><a href="Booking.html">Ride</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="navbut">
+                <button class="signin" type="button"><a href="signin.html">Sign in</a></button>
+                <button class="signin" type="button"><a href="signup.html">Sign up</a></button>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+
+        <div class="title">
+            <h1>Create New Account</h1>
+            <p>Join us today</p>
+        </div>
+        <form>
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email address" required>
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter your phone number" required>
+                <i class="fa-solid fa-phone"></i>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password" required>
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <div class="input-group">
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Re-enter your password" required>
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <button type="submit" class="btn">Create Account</button>
+
+        </form>
+
+        <div class="login-link">
+            Already have an account? <a href="signin.html">Login</a>
+        </div>
+
+        <div class="divider">OR</div>
+
+        <div class="social-btn">
+            <i class="fa-brands fa-google"></i>
+            Sign up with Google
+        </div>
+
+        <div class="social-btn">
+            <i class="fa-brands fa-apple"></i>
+            Sign up with Apple
+        </div>
+
+    </div>
+    <footer>
+        <div class="footer-contain">
+            <div class="footer">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a href="About.html">About the App</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer">
+                <h2>Our Services</h2>
+                <ul>
+                    <li><a href="#">Ride Booking</a></li>
+                    <li><a href="#">Airport Transfers</a></li>
+                    <li><a href="#">City Rides</a></li>
+                    <li><a href="#">Premium Cars</a></li>
+                </ul>
+            </div>
+            <div class="footer">
+                <h2>Contact Information</h2>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-envelope"></i> info@ridenow.com</li>
+                    <li><i class="fa-solid fa-phone"></i> +201215484525</li>
+                    <li><i class="fa-solid fa-location-crosshairs"></i> Cairo, Egypt</li>
+                </ul>
+            </div>
+            <div class="footer">
+                <h2>Follow Us</h2>
+                <ul class="social-icons">
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-bottom">
+            © 2026 RideNow. All rights reserved.
+        </div>
+    </footer>
+    <script>
+        const toggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".navlinks");
+        const navBut = document.querySelector(".navbut");
+
+        toggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+            navBut.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>

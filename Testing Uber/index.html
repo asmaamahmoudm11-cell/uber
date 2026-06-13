@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RideNow - Book your ride easily anywhere in Egypt.">
+    <title>RideNow | Book Your Ride</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <nav class="navbar">
+
+            <div class="navlogo">
+                <h1><a href="index.html">Uber</a></h1>
+            </div>
+            <div class="navlinks">
+                <ul>
+                    <li><button class="navhover" aria-label="Toggle Dark Mode"><i class="fa-solid fa-moon"></i></button>
+                    </li>
+                    <li><button class="navhover" aria-label="Change Language"><i
+                                class="fa-solid fa-language"></i></button></li>
+                    <li><a href="Booking.html">Ride</a></li>
+                    <li><a href="Services.html">About</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="navbut">
+                <button class="signin" type="button "><a href="signin.html">Sign in</a></button>
+                <button class="signin" type="button "><a href="signup.html">Sign up</a></button>
+            </div>
+            <button class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>
+                Book Your Ride Easily <br>
+                Anywhere in Egypt
+            </h1>
+            <p>Choose pickup and drop-off locations and set your ride time</p>
+        </section>
+        <div class="bookform">
+            <form action="booking" method="get">
+                <div class="content">
+                    <label for="pickup">Pickup Location</label>
+                    <input type="text" id="pickup" name="pickup" placeholder="Choose pickup location" required>
+                </div>
+                <div class="content">
+                    <label for="dropoff">Drop-off Location</label>
+                    <input type="text" id="dropoff" name="dropoff" placeholder="Choose drop-off location" required>
+                </div>
+                <div class="content">
+                    <label for="date">Ride Time</label>
+                    <input type="datetime-local" id="date" name="date" required>
+                </div>
+                <div class="content">
+                    <button type="submit" class="button">
+                        <a href="Booking.html">Book Now</a>
+                    </button>
+                </div>
+            </form>
+        </div>
+        <section class="planJou">
+            <div class="pjtext">
+                <h2>Plan Your Journey</h2>
+                <h3>Book your ride easily in Cairo and discover top destinations</h3>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> <a href="#">Attractions</a></li>
+                    <li><i class="fa-solid fa-bus"></i> <a href="#">Transport</a></li>
+                    <li><i class="fa-solid fa-hotel"></i> <a href="#">Hotels</a></li>
+                    <li><i class="fa-solid fa-face-smile"></i> <a href="#">Entertainment</a></li>
+                    <li><i class="fa-solid fa-utensils"></i> <a href="#">Restaurants</a></li>
+                </ul>
+            </div>
+            <div class="pjcardContainer">
+                <article class="pjInfo">
+                    <img src="great-pyramids-giza-aerial-scaled.webp" alt="The Great Pyramids of Giza in Cairo">
+                    <h2>The Great Pyramids</h2>
+                    <p>
+                        It takes an average of 3-7 minutes to get a ride within Cairo,
+                        and on average those rides cost between EGP 68–184.
+                    </p>
+                    <button>
+                        Know More
+                        <i class="fa-solid fa-angle-right"></i>
+                    </button>
+                </article>
+                <!-- MAP -->
+                <div class="pjmap">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d44602.02753901392!2d8.916868044848618!3d45.67839345414803!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sar!2sit!4v1772393743971!5m2!1sar!2sit"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <!-- LOCATIONS -->
+                <aside class="pjloc">
+                    <h2 class="title">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Available Locations
+                    </h2>
+                    <div class="card">
+                        <div class="info">
+                            <span><i class="fa-solid fa-location-dot"></i> Grand Egyptian Museum</span>
+                            <button type="button">Go</button>
+                        </div>
+                        <div class="info">
+                            <span><i class="fa-solid fa-location-dot"></i> Cairo Tower</span>
+                            <button type="button">Go</button>
+                        </div>
+                        <div class="info">
+                            <span><i class="fa-solid fa-location-dot"></i> Khan El Khalili</span>
+                            <button type="button">Go</button>
+                        </div>
+                        <div class="info">
+                            <span><i class="fa-solid fa-location-dot"></i> Al-Azhar Park</span>
+                            <button type="button">Go</button>
+                        </div>
+                        <div class="info">
+                            <span><i class="fa-solid fa-location-dot"></i> Zamalek</span>
+                            <button type="button">Go</button>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-contain">
+            <div class="footer">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a href="About.html">About the App</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer">
+                <h2>Our Services</h2>
+                <ul>
+                    <li><a href="Booking.html">Ride Booking</a></li>
+                    <li><a href="Booking.html">Airport Transfers</a></li>
+                    <li><a href="#">City Rides</a></li>
+                    <li><a href="Booking.html">Premium Cars</a></li>
+                </ul>
+            </div>
+            <div class="footer">
+                <h2>Contact Information</h2>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-envelope"></i> info@ridenow.com</li>
+                    <li><i class="fa-solid fa-phone"></i> +201215484525</li>
+                    <li><i class="fa-solid fa-location-crosshairs"></i> Cairo, Egypt</li>
+                </ul>
+            </div>
+            <div class="footer">
+                <h2>Follow Us</h2>
+                <ul class="social-icons">
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-bottom">
+            © 2026 RideNow. All rights reserved.
+        </div>
+    </footer>
+    <script>
+        const toggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".navlinks");
+        const navBut = document.querySelector(".navbut");
+        toggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+            navBut.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>

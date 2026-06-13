@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+
+            <div class="navlogo">
+                <h1><a href="index.html">Uber</a></h1>
+            </div>
+            <div class="navlinks">
+                <ul>
+                    <li><button class="navhover" aria-label="Toggle Dark Mode"><i class="fa-solid fa-moon"></i></button>
+                    </li>
+                    <li><button class="navhover" aria-label="Change Language"><i
+                                class="fa-solid fa-language"></i></button></li>
+                    <li><a href="Booking.html">Ride</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="navbut">
+                <button class="signin" type="button"><a href="signin.html">Sign in</a></button>
+                <button class="signin" type="button"><a href="signup.html">Sign up</a></button>
+            </div>
+            <button class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+    </header>
+
+    <div class="bookpContainer">
+
+        <div class="booktitle">
+            <h2>Book Your Ride</h2>
+
+        </div>
+
+        <div class="mainBook">
+            <div class="bookwindow">
+                <div class="bookwtitle">
+                    <h2>Ride Details</h2>
+                </div>
+                <div class="bookwtype">
+                    <div class="scooter">
+                        <i class="fa-solid fa-bicycle" style="color: rgb(0, 0, 0);"></i>
+                        <h3>Scooter</h3>
+                        <h4>Quick Solo Rides</h4>
+                        <h4>1*Base Price</h4>
+                    </div>
+                    <div class="car">
+                        <i class="fa-solid fa-car" style="color: rgb(0, 0, 0);"></i>
+                        <h3>Car</h3>
+                        <h4>Comfortable For families</h4>
+                        <h4>1.5*Base Price</h4>
+                    </div>
+                    <div class="mbus">
+                        <i class="fa-solid fa-bus-side" style="color: rgb(0, 0, 0);"></i>
+                        <h3>Mini Bus</h3>
+                        <h4>For Large Groups</h4>
+                        <h4>2.5*Base Price</h4>
+                    </div>
+
+
+                </div>
+                <div class="bookwNo">
+
+                    <div class="bookNoText">
+                        <h2>Number of Passengers</h2>
+                    </div>
+
+                    <div class="bookNoBox">
+                        <i class="fa-solid fa-person" style="color: rgb(0, 0, 0);"></i>
+
+                        <form class="bookNoForm" action="#" method="get">
+                            <label for="number">Enter a Number</label>
+                            <input type="number" id="number" name="number" placeholder="Enter No of Passengers" min="1"
+                                max="12">
+
+                        </form>
+                        <h4>Max No 12</h4>
+                    </div>
+
+                </div>
+                <div class="bookwgen">
+                    <div class="bookwgenText">
+
+                        <h2>Driver Gender</h2>
+                    </div>
+                    <div class="bookwgenBox">
+                        <div class="bookwgenCard">
+
+                            <i class="fa-solid fa-person" style="color: rgb(0, 0, 0);"></i>
+                            <h2>Any</h2>
+                        </div>
+                        <div class="bookwgenCard">
+                            <i class="fa-solid fa-person" style="color: rgb(0, 0, 0);"></i>
+
+                            <h2>Male</h2>
+                        </div>
+                        <div class="bookwgenCard">
+
+                            <i class="fa-solid fa-person" style="color: rgb(0, 0, 0);"></i>
+
+                            <h2>Woman</h2>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="bookwRT">
+                    <div class="bookwRTText">
+                        <h2>Ride Type</h2>
+                    </div>
+                    <div class="bookwRTBox">
+                        <div class="bookwRTCard">
+                            <i class="fa-solid fa-dollar-sign" style="color: rgb(0, 0, 0);"></i>
+                            <h2>Standard</h2>
+                            <p>Affordable Ride</p>
+
+                        </div>
+                        <div class="bookwRTCard">
+                            <i class="fa-solid fa-crown" style="color: rgb(0, 0, 0);"></i>
+                            <h2>Comfort</h2>
+                            <p>AC & Comfortable</p>
+
+
+                        </div>
+                    </div>
+                </div>
+                <div class="bookpick">
+
+                    <form action="#" method="get">
+
+                        <label for="pickup"><i class="fa-solid fa-location-arrow" style="color: rgb(0, 0, 0);"></i>
+                            Pick-Up Location</label>
+
+                        <select id="pickup" name="pickup">
+                            <option value="" selected disabled>Select a Pickup Location</option>
+                            <option value="cairo">Zamalek</option>
+                            <option value="alex">Nasr city</option>
+                            <option value="giza">Giza</option>
+                        </select>
+
+                        <label for="dropoff"><i class="fa-solid fa-location-dot" style="color: rgb(0, 0, 0);"></i>
+                            Drop-off Location</label>
+
+                        <select id="dropoff" name="dropoff">
+                            <option value="" selected disabled>Select a Drop-off Location</option>
+                            <option value="cairo">Zamalek</option>
+                            <option value="alex">Nasr city</option>
+                            <option value="giza">Giza</option>
+                        </select>
+
+
+
+                    </form>
+
+                </div>
+            </div>
+
+
+
+            <div class="bookmap">
+                <h2>Select Location</h2>
+                <div class="bookmapBtn">
+                    <button> <i class="fa-solid fa-location-arrow" style="color: rgb(0, 0, 0);"></i> Set Pick-Up
+                    </button>
+                    <button><i class="fa-solid fa-location-dot" style="color: rgb(0, 0, 0);"></i> Set Drop-off </button>
+                </div>
+                <div class="bookmapifram">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d27609.605935375257!2d31.3484089!3d30.117068800000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sar!2seg!4v1772473446807!5m2!1sar!2seg"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+
+            </div>
+        </div>
+
+
+        <div class="bookpayment">
+
+
+            <h2>Trip Summary</h2>
+
+            <!-- Vehicle -->
+            <div class="vehicle-box">
+                <div class="vehicle-icon">
+                    <i class="fa-solid fa-car"></i>
+                </div>
+                <div>
+                    <p class="label">Vehicle Type</p>
+                    <h3>Car</h3>
+                </div>
+            </div>
+
+            <!-- Passengers -->
+            <div class="row">
+                <span>Passengers</span>
+                <strong>4</strong>
+            </div>
+
+            <hr>
+
+            <!-- Pickup -->
+            <div class="info-block">
+                <i class="fa-solid fa-paper-plane pickup-icon"></i>
+                <div>
+                    <p class="label">Pickup</p>
+                    <h4>Downtown Cairo</h4>
+                </div>
+            </div>
+
+            <hr>
+
+            <!-- Dropoff -->
+            <div class="info-block">
+                <i class="fa-solid fa-location-dot drop-icon"></i>
+                <div>
+                    <p class="label">Drop-off</p>
+                    <h4>Selected Location</h4>
+                </div>
+            </div>
+
+            <hr>
+
+            <!-- Distance -->
+            <div class="row">
+                <span>Estimated Distance</span>
+                <strong>8.5 km</strong>
+            </div>
+
+            <hr>
+
+            <!-- Time -->
+            <div class="row">
+                <span><i class="fa-regular fa-clock"></i> Estimated Time</span>
+                <strong>26 min</strong>
+            </div>
+
+            <!-- Fare Box -->
+            <div class="fare-box">
+                <p>Estimated Fare</p>
+                <h1>144 - 176</h1>
+                <span>EGP</span>
+            </div>
+
+            <!-- Pay Button -->
+            <button class="pay-btn">
+                <i class="fa-regular fa-credit-card"></i>
+                Pay Now
+            </button>
+
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <div class="footer-contain">
+
+            <div class="footer">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a href="About.html">About the App</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <h2>Our Services</h2>
+                <ul>
+                    <li><a href="Booking.html">Ride Booking</a></li>
+                    <li><a href="#">Airport Transfers</a></li>
+                    <li><a href="#">City Rides</a></li>
+                    <li><a href="#">Premium Cars</a></li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <h2>Contact Information</h2>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-envelope"></i> info@ridenow.com</li>
+                    <li><i class="fa-solid fa-phone"></i> +201215484525</li>
+                    <li><i class="fa-solid fa-location-crosshairs"></i> Cairo, Egypt</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <h2>Follow Us</h2>
+                <ul class="social-icons">
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+            © 2026 RideNow. All rights reserved.
+        </div>
+
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        const toggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".navlinks");
+        const navBut = document.querySelector(".navbut");
+
+        toggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+            navBut.classList.toggle("active");
+        });
+    </script>
+
+
+
+</body>
+
+</html>
